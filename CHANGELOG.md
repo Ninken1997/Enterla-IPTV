@@ -4,6 +4,11 @@
 
 Newest releases appear first. This is an English summary of the development history; the [Turkish history](CHANGELOG.tr.md) retains the detailed original notes. Entries before 1.0 were reconstructed from development records and available APKs, and are not a complete change log.
 
+## 1.0.18
+
+- Redesigned the welcome screen shown when no M3U playlist or Xtream account is saved. The setup cards are wider, with bolder titles and readable descriptions.
+- The layout adapts to the screen. On larger displays, the cards stay centered with a maximum width.
+
 ## 1.0.17
 
 - Added Data saver for live TV: stop a channel automatically after 1, 3, 5 or 12 hours, or 1 day. The default is 3 hours; choose Off to disable it.

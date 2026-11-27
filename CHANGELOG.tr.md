@@ -4,6 +4,11 @@
 
 En yeni sürüm üsttedir. 1.0 öncesi notlar konuşma kaydı ve eldeki APK sürümlerinden geriye dönük derlenmiştir; eksiksiz bir değişiklik dökümü değildir.
 
+## 1.0.18
+
+- Kayıtlı M3U listesi veya Xtream hesabı yoksa yeni karşılama ekranı açılır. Geniş kartlar, daha kalın başlıklar ve okunaklı alt açıklamalarla kaynak seçmek kolaylaşır.
+- Karşılama ekranı farklı Android TV ekran boyutlarına uyum sağlar. Geniş ekranlarda kartlar ortalanır ve genişlikleri sınırlanır.
+
 ## 1.0.17
 
 - İnternet kotası koruması: aynı canlı kanal seçilen süre boyunca açık kaldığında yayın bağlantısı kapatılır. Varsayılan 3 saat; kapalı, 1, 3, 5, 12 saat ve 1 gün seçenekleri vardır.

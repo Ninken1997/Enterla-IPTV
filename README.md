@@ -8,9 +8,9 @@ A free IPTV player app for **Android TV and Google TV**. Watch your own **M3U pl
 
 Enterla IPTV is a player. **No channels, playlists or subscriptions are included.** Bring your own playlist or provider account.
 
-## What's new in 1.0.17
+## What's new in 1.0.18
 
-Data saver stops live TV from using data indefinitely when a channel is left on. Choose a time limit in Settings → Data saver; the default is 3 hours. A reminder lets you keep watching, and a stopped stream stays stopped until you choose to continue or select a channel. Xtream movies and series are unaffected.
+The welcome screen has wider M3U and Xtream cards with bolder titles and easy-to-read descriptions. The cards stay centered on larger displays. The screen appears when no playlist or account is saved.
 
 ## Designed for everyday TV viewing
 

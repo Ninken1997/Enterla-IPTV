@@ -17,9 +17,9 @@ M3U dosyası / adresi veya Xtream hesabıyla kullanılır. Kanal veya abonelik i
 
 **Dil:** Android'in dili otomatik kullanılır; desteklenmeyen dillerde İngilizce açılır. Ayarlar → Dil bölümünden elle seçim yapılabilir ve tercihiniz korunur. Türkçe, İngilizce, Almanca, İspanyolca, İtalyanca, Japonca, Brezilya Portekizcesi, Rusça ve Basitleştirilmiş Çince desteklenir. Sağlayıcının kanal adları ve kategorileri değişmez.
 
-## 1.0.17 yenilikleri
+## 1.0.18 yenilikleri
 
-İnternet kotası koruması, aynı kanal açık unutulduğunda yayın indirmesini durdurur. Ayarlar → İnternet kotası koruması bölümünden süre seçin; varsayılan 3 saattir. Uyarıda izlemeye devam edebilir, süreyi değiştirebilir veya korumayı kapatabilirsiniz. Durdurulan yayın siz devam etmeden ya da kanal seçmeden yeniden başlamaz. Xtream film ve dizileri etkilenmez.
+Kayıtlı M3U listesi veya Xtream hesabı yoksa karşılama ekranı geniş kartlar, daha kalın başlıklar ve okunaklı açıklamalarla açılır. Büyük ekranlarda kartlar ortada kalır.
 
 ## Nerede çalışır?
 
