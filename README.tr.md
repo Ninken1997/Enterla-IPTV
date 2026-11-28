@@ -4,10 +4,10 @@
 
 Android TV / Google TV için ücretsiz, çok dilli M3U ve Xtream oynatıcısı.
 
-**[En güncel APK'yı indir](https://github.com/Ninken1997/Enterla-IPTV/releases/latest)**
+**[Android TV / Google TV için indir](https://github.com/Ninken1997/Enterla-IPTV/releases/latest)** · [Samsung Tizen önizlemesi](#samsung-tizen-önizlemesi)
 
-- Standart APK: çoğu kullanıcı için başlangıç seçeneği.
-- Açılış yardımcılı APK: yeni Android TV sürümlerinde isteğe bağlı otomatik açılış desteği.
+- **Standart APK** çoğu kullanıcı için önerilen sürümdür.
+- **Açılış yardımcılı APK** aynı oynatıcıya isteğe bağlı bir otomatik açılış yardımcısı ekler. Standart sürüm cihaz açılınca başlamıyorsa bu APK'yı deneyin ve yardımcıyı Android'in erişilebilirlik ayarlarında etkinleştirin.
 
 İki APK aynı uygulamanın seçenekleridir; yan yana kurulmazlar. Güncellerken uygulamayı kaldırmayın, kullandığınız APK çeşidinin üzerine kurun. Listeler ve ayarlar korunur.
 
@@ -23,13 +23,18 @@ Kayıtlı M3U listesi veya Xtream hesabı yoksa karşılama ekranı geniş kartl
 
 Canlı TV listesi ve önizleme ekranı da yenilendi. Lacivert ve kömür temaları mavi tonlara kavuştu, kanal adları ve önizleme kenarı daha belirgin.
 
+## Samsung Tizen önizlemesi
+
+**[Samsung Tizen 0.1.0 geliştirici paketini indir](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/Enterla-IPTV-Tizen-0.1.0-INSTALL-KIT.zip)**. Pakette imzasız `.wgt` ve Türkçe kurulum kılavuzu var. Kurulum için TV'de Geliştirici Modu, Tizen Studio ve o TV'ye uygun Samsung sertifikası gerekiyor. Önizleme tarayıcıda denendi. Samsung TV'de kurulum ve yayın oynatma henüz doğrulanmadı.
+
 ## Nerede çalışır?
 
 | Cihaz / sistem | Durum |
 | --- | --- |
 | Android TV / Google TV, Android 8.0 ve üzeri | Hedeflenen sistem. Xiaomi TV Stick / TV Box, NVIDIA Shield ve Android TV kullanan TV'lerde uygun APK kurulabilir. |
 | Sony / TCL / Philips vb. TV | Markadan çok işletim sistemi önemlidir; cihaz Android TV / Google TV olmalıdır. |
-| Samsung Tizen / LG webOS | Doğrudan çalışmaz. HDMI üzerinden Android TV / Google TV kutusu veya Stick gerekir. |
+| Samsung Tizen | Ayrı [geliştirici önizlemesi](#samsung-tizen-önizlemesi) var. |
+| LG webOS | HDMI üzerinden Android TV / Google TV cihazı kullanılabilir. |
 | Apple TV (tvOS), Roku | Bu Android APK doğrudan çalışmaz. |
 | Android 7.1 ve daha eski | Kurulmaz; minimum Android 8.0 gerekir. |
 | Telefon / tablet | TV ve kumanda için tasarlanmıştır; mobil kullanım desteği verilmez. |
@@ -45,6 +50,6 @@ Canlı TV listesi ve önizleme ekranı da yenilendi. Lacivert ve kömür temalar
 
 [Enterla](https://www.enterla.net/) · [MemoriBox](https://www.memoribox.net/)
 
-Bu alan resmî APK dağıtımı ve sürüm notları içindir.
+Bu alan Enterla IPTV'nin resmî indirme ve sürüm notları sayfasıdır.
 
-**Lisanslar:** Oynatma için AndroidX Media3 (Apache 2.0), ses uyumluluğu için io.put / FFmpeg (Apache 2.0 / LGPL 2.1+) ve AndroidX altyapısı kullanılır. Bildirimler ve tam lisans metinleri uygulamada Hakkında bölümündedir. [FFmpeg ses bileşeninin özgün kaynak / yeniden derleme paketi](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.14/FFmpeg-audio-1.11.1-1-source.tar.xz) ayrı sunulur; Enterla IPTV'nin kendi kodu değildir.
+Android sürümü oynatma için AndroidX Media3 (Apache 2.0), ses uyumluluğu için io.put / FFmpeg (Apache 2.0 / LGPL 2.1+) ve AndroidX altyapısı kullanır. Bildirimler ve tam lisans metinleri uygulamanın **Hakkında** bölümündedir. [FFmpeg ses bileşeninin kaynak ve yeniden derleme paketi](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/FFmpeg-audio-1.11.1-1-source.tar.xz) ayrı sunulur.
