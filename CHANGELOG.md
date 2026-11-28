@@ -6,6 +6,8 @@ Newest releases appear first. This is an English summary of the development hist
 
 ## 1.0.18
 
+- Refined the navy and charcoal themes, strengthened channel titles and added a clearer preview border in M3U and Xtream Live TV.
+
 - Redesigned the welcome screen shown when no M3U playlist or Xtream account is saved. The setup cards are wider, with bolder titles and readable descriptions.
 - The layout adapts to the screen. On larger displays, the cards stay centered with a maximum width.
 

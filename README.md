@@ -12,6 +12,8 @@ Enterla IPTV is a player. **No channels, playlists or subscriptions are included
 
 The welcome screen has wider M3U and Xtream cards with bolder titles and easy-to-read descriptions. The cards stay centered on larger displays. The screen appears when no playlist or account is saved.
 
+The Live TV list and preview also get refined navy and charcoal colors, bolder channel names and a clearer preview border.
+
 ## Designed for everyday TV viewing
 
 - Load an M3U file or playlist URL, or sign in with an Xtream server, username and password.

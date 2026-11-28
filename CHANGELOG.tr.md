@@ -6,6 +6,8 @@ En yeni sürüm üsttedir. 1.0 öncesi notlar konuşma kaydı ve eldeki APK sür
 
 ## 1.0.18
 
+- Canlı TV ekranında lacivert ve kömür temalarına mavi tonlar eklendi. M3U ve Xtream kanal adları daha belirgin, önizleme çerçevesi daha net.
+
 - Kayıtlı M3U listesi veya Xtream hesabı yoksa yeni karşılama ekranı açılır. Geniş kartlar, daha kalın başlıklar ve okunaklı alt açıklamalarla kaynak seçmek kolaylaşır.
 - Karşılama ekranı farklı Android TV ekran boyutlarına uyum sağlar. Geniş ekranlarda kartlar ortalanır ve genişlikleri sınırlanır.
 

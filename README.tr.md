@@ -21,6 +21,8 @@ M3U dosyası / adresi veya Xtream hesabıyla kullanılır. Kanal veya abonelik i
 
 Kayıtlı M3U listesi veya Xtream hesabı yoksa karşılama ekranı geniş kartlar, daha kalın başlıklar ve okunaklı açıklamalarla açılır. Büyük ekranlarda kartlar ortada kalır.
 
+Canlı TV listesi ve önizleme ekranı da yenilendi. Lacivert ve kömür temaları mavi tonlara kavuştu, kanal adları ve önizleme kenarı daha belirgin.
+
 ## Nerede çalışır?
 
 | Cihaz / sistem | Durum |
