@@ -17,15 +17,17 @@ M3U dosyası / adresi veya Xtream hesabıyla kullanılır. Kanal veya abonelik i
 
 **Dil:** Android'in dili otomatik kullanılır; desteklenmeyen dillerde İngilizce açılır. Ayarlar → Dil bölümünden elle seçim yapılabilir ve tercihiniz korunur. Türkçe, İngilizce, Almanca, İspanyolca, İtalyanca, Japonca, Brezilya Portekizcesi, Rusça ve Basitleştirilmiş Çince desteklenir. Sağlayıcının kanal adları ve kategorileri değişmez.
 
-## 1.0.18 yenilikleri
+## 1.0.19 yenilikleri
 
-Kayıtlı M3U listesi veya Xtream hesabı yoksa karşılama ekranı geniş kartlar, daha kalın başlıklar ve okunaklı açıklamalarla açılır. Büyük ekranlarda kartlar ortada kalır.
-
-Canlı TV listesi ve önizleme ekranı da yenilendi. Lacivert ve kömür temaları mavi tonlara kavuştu, kanal adları ve önizleme kenarı daha belirgin.
+- Kumandanızda Önceki kanal tuşu varsa M3U listesinde veya aynı Xtream kategorisinde son izlediğiniz iki kanal arasında geçiş yapabilirsiniz.
+- Film ve dizilerde sağ veya sol oka bir kez basınca 10 saniye atlarsınız. Basılı tuttuğunuzda ileri veya geri sarma hızlanır. Uygulamaya döndüğünüzde duraklattığınız video siz başlatana kadar bekler.
+- Tam ekran kanal listesi açıkken bilgi şeridi gizlenir. Büyük yazıda kanal adları ve kumanda ipuçları ekrana daha iyi sığar.
+- Xtream’de son kanala dönüş ve uzun listelerde kanal numaraları düzeltildi. Aramada I, İ, ı ve i harfleri aynı kabul edilir.
+- Oynatma bilgileri ve liste açıklamaları seçtiğiniz dilde gösterilir.
 
 ## Samsung Tizen önizlemesi
 
-**[Samsung Tizen 0.1.0 geliştirici paketini indir](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/Enterla-IPTV-Tizen-0.1.0-INSTALL-KIT.zip)**. Pakette imzasız `.wgt` ve Türkçe kurulum kılavuzu var. Kurulum için TV'de Geliştirici Modu, Tizen Studio ve o TV'ye uygun Samsung sertifikası gerekiyor. Önizleme tarayıcıda denendi. Samsung TV'de kurulum ve yayın oynatma henüz doğrulanmadı.
+**[Samsung Tizen 0.1.0 geliştirici paketini indir](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.19/Enterla-IPTV-Tizen-0.1.0-INSTALL-KIT.zip)**. Pakette imzasız `.wgt` ve Türkçe kurulum kılavuzu var. Kurulum için TV'de Geliştirici Modu, Tizen Studio ve o TV'ye uygun Samsung sertifikası gerekiyor. Önizleme tarayıcıda denendi. Samsung TV'de kurulum ve yayın oynatma henüz doğrulanmadı.
 
 ## Nerede çalışır?
 
@@ -52,4 +54,4 @@ Canlı TV listesi ve önizleme ekranı da yenilendi. Lacivert ve kömür temalar
 
 Bu alan Enterla IPTV'nin resmî indirme ve sürüm notları sayfasıdır.
 
-Android sürümü oynatma için AndroidX Media3 (Apache 2.0), ses uyumluluğu için io.put / FFmpeg (Apache 2.0 / LGPL 2.1+) ve AndroidX altyapısı kullanır. Bildirimler ve tam lisans metinleri uygulamanın **Hakkında** bölümündedir. [FFmpeg ses bileşeninin kaynak ve yeniden derleme paketi](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/FFmpeg-audio-1.11.1-1-source.tar.xz) ayrı sunulur.
+Android sürümü oynatma için AndroidX Media3 (Apache 2.0), ses uyumluluğu için io.put / FFmpeg (Apache 2.0 / LGPL 2.1+) ve AndroidX altyapısı kullanır. Bildirimler ve tam lisans metinleri uygulamanın **Hakkında** bölümündedir. [FFmpeg ses bileşeninin kaynak ve yeniden derleme paketi](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.19/FFmpeg-audio-1.11.1-1-source.tar.xz) ayrı sunulur.

@@ -4,6 +4,14 @@
 
 Newest releases appear first. This is an English summary of the development history; the [Turkish history](CHANGELOG.tr.md) retains the detailed original notes. Entries before 1.0 were reconstructed from development records and available APKs, and are not a complete change log.
 
+## 1.0.19
+
+- Use the Previous Channel button on compatible remotes to switch between the last two channels in your M3U playlist or current Xtream category.
+- Tap left or right to skip 10 seconds in movies and episodes. Hold the button to seek faster. Paused videos stay paused when you return to the app.
+- The info bar now hides while the full-screen channel list is open. Channel names and remote hints fit better at large text sizes.
+- Fixed channel numbering and returning to the last channel in long Xtream lists. Search now treats I, İ, ı and i as the same letter.
+- Playback details and playlist labels now follow your language settings.
+
 ## 1.0.18
 
 - Refined the navy and charcoal themes, strengthened channel titles and added a clearer preview border in M3U and Xtream Live TV.

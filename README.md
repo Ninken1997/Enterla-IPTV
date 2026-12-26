@@ -8,11 +8,13 @@ A free IPTV player app for **Android TV and Google TV**. Watch your own **M3U pl
 
 Enterla IPTV is a player. **No channels, playlists or subscriptions are included.** Bring your own playlist or provider account.
 
-## What's new in 1.0.18
+## What's new in 1.0.19
 
-The welcome screen has wider M3U and Xtream cards with bolder titles and easy-to-read descriptions. The cards stay centered on larger displays. The screen appears when no playlist or account is saved.
-
-The Live TV list and preview also get refined navy and charcoal colors, bolder channel names and a clearer preview border.
+- Use the Previous Channel button on compatible remotes to switch between the last two channels in your M3U playlist or current Xtream category.
+- Tap left or right to skip 10 seconds in movies and episodes. Hold the button to seek faster. Paused videos stay paused when you return to the app.
+- The info bar now hides while the full-screen channel list is open. Channel names and remote hints fit better at large text sizes.
+- Fixed channel numbering and returning to the last channel in long Xtream lists. Search now treats I, İ, ı and i as the same letter.
+- Playback details and playlist labels now follow your language settings.
 
 ## Designed for everyday TV viewing
 
@@ -37,7 +39,7 @@ For in-app updates, open **Settings → Updates → Check again**. Download the 
 
 ## Samsung Tizen preview
 
-**[Download the Samsung Tizen 0.1.0 developer kit](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/Enterla-IPTV-Tizen-0.1.0-INSTALL-KIT.zip)**. It includes an unsigned `.wgt` and English and Turkish installation guides. Installation requires Developer Mode, Tizen Studio, and a Samsung certificate for the target TV. The preview has been tested in a browser. Installation and playback on a Samsung TV are still unverified.
+**[Download the Samsung Tizen 0.1.0 developer kit](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.19/Enterla-IPTV-Tizen-0.1.0-INSTALL-KIT.zip)**. It includes an unsigned `.wgt` and English and Turkish installation guides. Installation requires Developer Mode, Tizen Studio, and a Samsung certificate for the target TV. The preview has been tested in a browser. Installation and playback on a Samsung TV are still unverified.
 
 ## Languages
 
@@ -68,6 +70,6 @@ The app follows your Android language by default and falls back to English when 
 
 This is the official **download and release-notes repository** for Enterla IPTV.
 
-The Android player uses AndroidX Media3 (Apache 2.0), io.put / FFmpeg audio support (Apache 2.0 / LGPL 2.1+) and AndroidX components. Notices and license texts are available in **Settings → About**. The matching [FFmpeg audio component source and rebuild package](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.18/FFmpeg-audio-1.11.1-1-source.tar.xz) is available separately.
+The Android player uses AndroidX Media3 (Apache 2.0), io.put / FFmpeg audio support (Apache 2.0 / LGPL 2.1+) and AndroidX components. Notices and license texts are available in **Settings → About**. The matching [FFmpeg audio component source and rebuild package](https://github.com/Ninken1997/Enterla-IPTV/releases/download/v1.0.19/FFmpeg-audio-1.11.1-1-source.tar.xz) is available separately.
 
 [Enterla](https://www.enterla.net/) · [MemoriBox](https://www.memoribox.net/)

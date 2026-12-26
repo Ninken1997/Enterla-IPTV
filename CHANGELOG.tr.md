@@ -4,6 +4,14 @@
 
 En yeni sürüm üsttedir. 1.0 öncesi notlar konuşma kaydı ve eldeki APK sürümlerinden geriye dönük derlenmiştir; eksiksiz bir değişiklik dökümü değildir.
 
+## 1.0.19
+
+- Kumandanızda Önceki kanal tuşu varsa M3U listesinde veya aynı Xtream kategorisinde son izlediğiniz iki kanal arasında geçiş yapabilirsiniz.
+- Film ve dizilerde sağ veya sol oka bir kez basınca 10 saniye atlarsınız. Basılı tuttuğunuzda ileri veya geri sarma hızlanır. Uygulamaya döndüğünüzde duraklattığınız video siz başlatana kadar bekler.
+- Tam ekran kanal listesi açıkken bilgi şeridi gizlenir. Büyük yazıda kanal adları ve kumanda ipuçları ekrana daha iyi sığar.
+- Xtream’de son kanala dönüş ve uzun listelerde kanal numaraları düzeltildi. Aramada I, İ, ı ve i harfleri aynı kabul edilir.
+- Oynatma bilgileri ve liste açıklamaları seçtiğiniz dilde gösterilir.
+
 ## 1.0.18
 
 - Canlı TV ekranında lacivert ve kömür temalarına mavi tonlar eklendi. M3U ve Xtream kanal adları daha belirgin, önizleme çerçevesi daha net.
